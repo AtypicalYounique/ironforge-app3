@@ -19,11 +19,86 @@ type Question = {
 };
 
 const BANK: Question[] = [
-  // ───────── BEGINNER (12) ─────────  target choice length ~50-55
+  // ───────── BEGINNER (12) · 5 fun-facts, 5 products, 2 industry ─────────
   {
     id: "b1",
     level: "beginner",
-    topic: "company",
+    topic: "company-fun-facts",
+    q: "Who founded Ironforge and serves as its CEO?",
+    options: [
+      "Italo Casas, a former Node.js core team contributor today",
+      "Mert Mumtaz, the chief executive of the Helius Labs team",
+      "Anatoly Yakovenko, the chief architect of the Solana Labs",
+      "Lucas Bruder, the chief executive of the Jito Labs team",
+    ],
+    answer: 0,
+    explain:
+      "Per LinkedIn and the Ironforge pre-seed announcement, Italo Casas (italoacasas) founded Ironforge and led it as CEO until the Sanctum acquisition.",
+  },
+  {
+    id: "b2",
+    level: "beginner",
+    topic: "company-fun-facts",
+    q: "In what year was Ironforge founded as a company?",
+    options: [
+      "2022, the year Italo Casas started Ironforge in Florida",
+      "2018, the year Solana mainnet-beta went live for Ironforge",
+      "2020, the year Phantom wallet shipped its first Solana app",
+      "2024, the year Firedancer testnet client first hit Solana",
+    ],
+    answer: 0,
+    explain:
+      "Italo Casas's LinkedIn lists Ironforge from August 2022. Preqin's profile of Ironforge, Inc. lists 2022 as the founding year.",
+  },
+  {
+    id: "b3",
+    level: "beginner",
+    topic: "company-fun-facts",
+    q: "In which US state is Ironforge, Inc. headquartered?",
+    options: [
+      "Florida, where founder Italo Casas is based on LinkedIn",
+      "California, where most Solana startups have their offices",
+      "New York, where most Web3 venture investors are now based",
+      "Wyoming, where many crypto LLCs file legal incorporation",
+    ],
+    answer: 0,
+    explain:
+      "Preqin lists Ironforge, Inc. as Florida-based. Italo Casas's LinkedIn shows him in the Miami / Fort Lauderdale area.",
+  },
+  {
+    id: "b4",
+    level: "beginner",
+    topic: "company-fun-facts",
+    q: "Who led the Ironforge pre-seed funding round of 2023?",
+    options: [
+      "Reciprocal Ventures led the Ironforge pre-seed round",
+      "Paradigm Capital led the Ironforge pre-seed round",
+      "Multicoin Capital led the Ironforge pre-seed round",
+      "Andreessen Horowitz led the Ironforge pre-seed round",
+    ],
+    answer: 0,
+    explain:
+      "Per Ironforge's own pre-seed blog post (June 2023), Reciprocal Ventures led the round, with Hash3, 6th Man Ventures, Alchemy, Monoceros, and Portage participating.",
+  },
+  {
+    id: "b5",
+    level: "beginner",
+    topic: "company-fun-facts",
+    q: "Which Solana company acquired Ironforge in mid-2025?",
+    options: [
+      "Sanctum, the Solana liquid staking platform by Igneous",
+      "Helius, the Solana RPC and developer tooling provider",
+      "Triton One, a Solana validator and RPC infra provider",
+      "Jito Labs, the Solana MEV and stake-pool bundle infra",
+    ],
+    answer: 0,
+    explain:
+      "Sanctum (also known as Igneous Labs), the Solana liquid-staking platform, acquired Ironforge on July 18, 2025, per Sanctum's blog and Blockworks.",
+  },
+  {
+    id: "b6",
+    level: "beginner",
+    topic: "company-products",
     q: "What is Ironforge in the Solana developer stack?",
     options: [
       "A Solana-only DevOps platform with full RPC routing tools",
@@ -33,12 +108,12 @@ const BANK: Question[] = [
     ],
     answer: 0,
     explain:
-      "Ironforge is a Solana-only DevOps platform: RPC routing (sequential and parallel), firewall rules, observability, and transaction monitoring.",
+      "Ironforge is a Solana-only DevOps platform: RPC routing (Sequential and Parallel), firewall rules, observability, and transaction monitoring.",
   },
   {
-    id: "b2",
+    id: "b7",
     level: "beginner",
-    topic: "company",
+    topic: "company-products",
     q: "Which blockchain does Ironforge support exclusively?",
     options: [
       "Solana mainnet-beta only, never Ethereum or any L2 chain",
@@ -51,10 +126,10 @@ const BANK: Question[] = [
       "Ironforge is positioned as Solana-only. The platform does not advertise support for Ethereum or any L2 rollup.",
   },
   {
-    id: "b3",
+    id: "b8",
     level: "beginner",
-    topic: "company",
-    q: "What is the published Ironforge marketing tagline?",
+    topic: "company-products",
+    q: "What is Ironforge's published marketing tagline?",
     options: [
       "Your complete DevOps platform for Web3 (Ironforge tagline)",
       "The fastest Ethereum RPC service for production team setups",
@@ -66,69 +141,39 @@ const BANK: Question[] = [
       "Ironforge markets itself as 'Your complete DevOps platform for Web3'. The other lines describe Firedancer, Helius, or Blocknative.",
   },
   {
-    id: "b4",
+    id: "b9",
     level: "beginner",
-    topic: "pricing",
+    topic: "company-products",
     q: "What is the price of Ironforge's free plan tier?",
     options: [
-      "$0 per month, with 100k Solana RPC requests included today",
-      "$9 per month with 1M Solana RPC requests on a free trial",
-      "$19 per month with 5M Solana RPC requests for indie devs",
-      "$29 per month with 10M Solana RPC requests after a trial",
+      "$0 per month, with 100k Solana RPC requests included",
+      "$9 per month, with 1M Solana RPC requests on free trial",
+      "$19 per month, with 5M Solana RPC requests for indie devs",
+      "$29 per month, with 10M Solana RPC requests after a trial",
     ],
     answer: 0,
     explain:
-      "The free tier is $0/mo with 100k requests, 2 RPC Endpoints, 1 team member, full analytics, logs, and Discord support.",
+      "Per the Ironforge pricing page, the free tier is $0/mo with 100k requests, 2 RPC Endpoints, 1 team member, plus Discord support.",
   },
   {
-    id: "b5",
+    id: "b10",
     level: "beginner",
-    topic: "solana",
-    q: "What is the unit of Solana transaction execution cost called?",
+    topic: "company-products",
+    q: "Which customer logos appear on the Ironforge homepage?",
     options: [
-      "A compute unit (CU), the Solana equivalent of EVM gas units",
-      "A computation gas (CGAS), the Solana equivalent of L1 gas",
-      "A transaction priority weight unit, the Solana load metric",
-      "A Solana priority slot ticket, the on-chain bandwidth coin",
+      "Solflare, Jupiter, Star Atlas, and Crossmint, on Solana",
+      "Uniswap and OpenSea, the well-known Ethereum protocols",
+      "Aave and ConsenSys, both Ethereum-only protocol stacks",
+      "Polygon and Optimism, two Ethereum L2 ecosystem brands",
     ],
     answer: 0,
     explain:
-      "Solana transactions are metered in compute units (CU). A single transaction can request up to 1.4M CU.",
+      "Ironforge's homepage and Solana Compass profile list Solflare, Jupiter, Star Atlas, Crossmint, Triton One, Switchboard, and others as customers.",
   },
   {
-    id: "b6",
+    id: "b11",
     level: "beginner",
-    topic: "solana",
-    q: "What is the typical Solana mainnet slot duration?",
-    options: [
-      "About 400 milliseconds per slot on Solana's mainnet-beta",
-      "About 12 seconds per slot, like Ethereum mainnet finality",
-      "About 2 seconds per slot, like Polygon proof-of-stake nodes",
-      "About 60 seconds per slot, like an Avalanche subnet config",
-    ],
-    answer: 0,
-    explain:
-      "Solana targets ~400ms slots, much faster than Ethereum's 12s blocks. This shapes how RPC routing and confirmations behave.",
-  },
-  {
-    id: "b7",
-    level: "beginner",
-    topic: "solana",
-    q: "What is web3.js in the Solana ecosystem usually referring to?",
-    options: [
-      "@solana/web3.js, the official Solana JS client library now",
-      "@ethereumjs/web3, the Ethereum JS client used on EVM L2s",
-      "@infura/web3.js, an Ethereum RPC wrapper from Infura's team",
-      "@helius-labs/web3.js, an Ethereum mempool client from Helius",
-    ],
-    answer: 0,
-    explain:
-      "@solana/web3.js is the official Solana JavaScript client library used by most dApps, wallets, and trading bots.",
-  },
-  {
-    id: "b8",
-    level: "beginner",
-    topic: "solana",
+    topic: "industry",
     q: "What does the acronym RPC stand for in this context?",
     options: [
       "Remote Procedure Call, the JSON request-response protocol",
@@ -141,132 +186,147 @@ const BANK: Question[] = [
       "RPC stands for Remote Procedure Call. Solana RPC nodes serve JSON-RPC requests like getAccountInfo and sendTransaction.",
   },
   {
-    id: "b9",
-    level: "beginner",
-    topic: "solana",
-    q: "What is a JSON-RPC method on a Solana node?",
-    options: [
-      "A named function like getAccountInfo or sendTransaction",
-      "A staked Solana validator that votes on a leader's proposal",
-      "A subscription channel like a Geyser or Yellowstone gRPC",
-      "A Solana block explorer page on Solscan or Solana Beach UI",
-    ],
-    answer: 0,
-    explain:
-      "A JSON-RPC method is a named function the node responds to: getAccountInfo, getTransaction, getProgramAccounts, sendTransaction, etc.",
-  },
-  {
-    id: "b10",
-    level: "beginner",
-    topic: "company",
-    q: "Which customer logo is shown on the Ironforge homepage?",
-    options: [
-      "Solflare and Jupiter (real Ironforge customer logos shown)",
-      "Uniswap and OpenSea (real Ethereum customers, not Solana)",
-      "Aave and ConsenSys (Ethereum-only, not Solana customers)",
-      "Polygon and Optimism (L2 ecosystems, not Solana customers)",
-    ],
-    answer: 0,
-    explain:
-      "Ironforge displays Solana logos including StarAtlas, Solflare, Jupiter, BONKBot, Crossmint, TipLink, Orca, Kamino, and Marinade.",
-  },
-  {
-    id: "b11",
-    level: "beginner",
-    topic: "company",
-    q: "In which year did Ironforge raise its pre-seed funding round?",
-    options: [
-      "2023, a $2.6M pre-seed round closed during the June window",
-      "2019, an early seed round with major Solana ecosystem VCs",
-      "2017, a token sale that funded the entire Solana platform",
-      "2025, a Series A round led by an Ethereum infrastructure VC",
-    ],
-    answer: 0,
-    explain:
-      "Ironforge raised a $2.6M pre-seed round in June 2023, focused on Solana DevOps infrastructure tooling.",
-  },
-  {
     id: "b12",
     level: "beginner",
-    topic: "company",
-    q: "Which Solana parent company integrates with Ironforge today?",
+    topic: "industry",
+    q: "What is the typical Solana mainnet slot duration?",
     options: [
-      "Sanctum (Igneous Labs), the Solana liquid staking platform",
-      "Helius Labs, the Solana node and developer tooling provider",
-      "Triton One, a Solana validator and RPC node infrastructure",
-      "Jito Labs, the Solana MEV and stake-pool bundle infra team",
+      "About 400 milliseconds per slot on Solana's mainnet-beta",
+      "About 12 seconds per slot, like Ethereum mainnet finality",
+      "About 2 seconds per slot, like Polygon proof-of-stake nodes",
+      "About 60 seconds per slot, like an Avalanche subnet config",
     ],
     answer: 0,
     explain:
-      "Ironforge has been acquired by or integrated with Sanctum, the Solana liquid staking platform built by Igneous Labs.",
+      "Solana targets ~400ms slots, much faster than Ethereum's 12s blocks. This shapes how RPC routing and confirmations behave.",
   },
 
-  // ───────── INTERMEDIATE (12) ─────────  target choice length ~60-66
+  // ───────── INTERMEDIATE (12) · 5 fun-facts, 5 products, 2 industry ─────────
   {
     id: "i1",
     level: "intermediate",
-    topic: "pricing",
-    q: "What are Ironforge's monthly request limits across the four plan tiers?",
+    topic: "company-fun-facts",
+    q: "How much did Ironforge raise in its 2023 pre-seed funding round?",
     options: [
-      "free 100k, hobby 1M, scale 250M, business 750M total monthly requests",
-      "free 50k, hobby 500k, scale 100M, business 500M monthly requests across",
-      "free 200k, hobby 2M, scale 500M, business 1B monthly requests today",
-      "free 1M, hobby 10M, scale 100M, business 1B monthly requests today",
+      "$2.6M, announced in June 2023, led by Reciprocal Ventures of NYC",
+      "$5.0M, announced in May 2023, led by Multicoin Capital fund of TX",
+      "$8.5M, announced in July 2023, led by Paradigm Capital fund of SF",
+      "$12.0M, announced in March 2023, led by Andreessen Horowitz of CA",
     ],
     answer: 0,
     explain:
-      "Plan limits are free 100k, hobby 1M, scale 250M, business 750M Solana RPC requests per month.",
+      "Per Ironforge's own pre-seed blog post (June 12, 2023), Ironforge raised $2.6M with Reciprocal Ventures leading the pre-seed round.",
   },
   {
     id: "i2",
     level: "intermediate",
-    topic: "pricing",
-    q: "What is Ironforge's published per-million overage rate above plan?",
+    topic: "company-fun-facts",
+    q: "Which two angel investors backed Ironforge's 2023 pre-seed round?",
     options: [
-      "A flat $3 per million requests on hobby, scale, and business tiers",
-      "A flat $1 per million requests on scale and business plan tiers only",
-      "A flat $5 per million requests on hobby, scale, and business plan tiers",
-      "A tiered $10 per million requests rate on the business plan tier today",
+      "Rodrigo Fernandez of Crossmint and Stepan Simkin of Squads Protocol",
+      "Anatoly Yakovenko of Solana Labs and Raj Gokal of the Solana team",
+      "Mert Mumtaz of Helius Labs and Lucas Bruder of the Jito Labs team",
+      "Toly of Solana Labs and Armani Ferrante of Backpack Coral fund team",
     ],
     answer: 0,
     explain:
-      "Overage is flat $3 per million requests above the plan's included quota on hobby, scale, and business.",
+      "Ironforge's pre-seed blog names angels Rodrigo Fernandez (Crossmint) and Stepan Simkin (Squads Protocol) alongside the institutional investors.",
   },
   {
     id: "i3",
     level: "intermediate",
-    topic: "pricing",
-    q: "How many team member seats are included in each Ironforge plan tier?",
+    topic: "company-fun-facts",
+    q: "In which year and month was the Sanctum acquisition of Ironforge announced?",
     options: [
-      "free 1 seat, hobby 2 seats, scale 10 seats, business 20 seats per plan",
-      "free 1 seat, hobby 5 seats, scale 25 seats, business 50 seats per plan",
-      "free 2 seats, hobby 4 seats, scale 12 seats, business 24 seats per plan",
-      "free 3 seats, hobby 6 seats, scale 15 seats, business 30 seats per plan",
+      "July 2025, when Sanctum publicly announced the all-cash Ironforge deal",
+      "March 2025, when Sanctum publicly announced the all-cash Ironforge deal",
+      "October 2024, when Sanctum publicly announced the all-stock Ironforge deal",
+      "January 2025, when Sanctum publicly announced the all-stock Ironforge deal",
     ],
     answer: 0,
     explain:
-      "Team seats are free 1, hobby 2, scale 10, business 20. Pro+ style unlimited seats are not part of Ironforge's published model.",
+      "Sanctum announced the acquisition of Ironforge on July 18, 2025, in an all-cash deal, per Sanctum's blog and Blockworks reporting.",
   },
   {
     id: "i4",
     level: "intermediate",
-    topic: "pricing",
-    q: "What is the published monthly price of the Ironforge hobby plan tier?",
+    topic: "company-fun-facts",
+    q: "What did Ironforge founder Italo Casas do after the Sanctum acquisition?",
     options: [
-      "$49 per month, with 1M Solana RPC requests and 3 RPC Endpoints today",
-      "$19 per month, with 1M Solana RPC requests and 5 RPC Endpoints today",
-      "$99 per month, with 5M Solana RPC requests and 10 RPC Endpoints today",
-      "$199 per month, with 10M Solana RPC requests and 25 RPC Endpoints",
+      "He joined Jupiter Exchange as Chief Technology Officer in August 2025",
+      "He joined Helius Labs as Chief Technology Officer in October 2025 USA",
+      "He joined Triton One as Chief Technology Officer in November 2025 USA",
+      "He joined Solana Foundation as Chief Technology Officer in July 2025",
     ],
     answer: 0,
     explain:
-      "hobby is $49/mo with 1M requests, 3 RPC Endpoints, 2 team members, plus everything in free, with Discord support.",
+      "Per his LinkedIn, Italo Casas joined Jupiter Exchange as CTO in August 2025, immediately after the Sanctum acquisition closed.",
   },
   {
     id: "i5",
     level: "intermediate",
-    topic: "pricing",
-    q: "What is the published monthly price of the Ironforge scale plan tier?",
+    topic: "company-fun-facts",
+    q: "What share of Solana transaction volume did Ironforge handle at its peak?",
+    options: [
+      "Up to one-third of all Solana transaction volume, per the Sanctum post",
+      "Up to one-half of all Solana transaction volume, per the Sanctum acq post",
+      "Up to one-tenth of all Solana transaction volume, per the Sanctum acq post",
+      "Up to one-fifth of all Solana transaction volume, per the Sanctum acq post",
+    ],
+    answer: 0,
+    explain:
+      "Sanctum's acquisition announcement and X post state Ironforge handled up to one-third of all Solana transaction volume at its peak.",
+  },
+  {
+    id: "i6",
+    level: "intermediate",
+    topic: "company-products",
+    q: "What are Ironforge's monthly request limits across the four plan tiers?",
+    options: [
+      "free 100k, hobby 1M, scale 250M, business 750M monthly Solana requests",
+      "free 50k, hobby 500k, scale 100M, business 500M monthly Solana requests",
+      "free 200k, hobby 2M, scale 500M, business 1B monthly Solana requests",
+      "free 1M, hobby 10M, scale 100M, business 1B monthly Solana requests",
+    ],
+    answer: 0,
+    explain:
+      "Per the Ironforge pricing page: free 100k, hobby 1M, scale 250M, business 750M Solana RPC requests included per month.",
+  },
+  {
+    id: "i7",
+    level: "intermediate",
+    topic: "company-products",
+    q: "What is the published per-million overage rate above an Ironforge plan?",
+    options: [
+      "A flat $3 per million requests on hobby, scale, and business tiers",
+      "A flat $1 per million requests on scale and business plan tiers only",
+      "A flat $5 per million requests on hobby, scale, and business tiers",
+      "A tiered $10 per million requests rate on the business plan tier",
+    ],
+    answer: 0,
+    explain:
+      "Overage is flat $3 per million requests above the plan's included quota on hobby, scale, and business tiers.",
+  },
+  {
+    id: "i8",
+    level: "intermediate",
+    topic: "company-products",
+    q: "What is the published monthly price of the Ironforge hobby plan?",
+    options: [
+      "$49 per month, with 1M Solana requests and 3 RPC Endpoints today",
+      "$19 per month, with 1M Solana requests and 5 RPC Endpoints today",
+      "$99 per month, with 5M Solana requests and 10 RPC Endpoints today",
+      "$199 per month, with 10M Solana requests and 25 RPC Endpoints",
+    ],
+    answer: 0,
+    explain:
+      "Hobby is $49/mo with 1M requests, 3 RPC Endpoints, 2 team members, plus everything in free, with Discord support.",
+  },
+  {
+    id: "i9",
+    level: "intermediate",
+    topic: "company-products",
+    q: "What is the published monthly price of the Ironforge scale plan?",
     options: [
       "$249 per month, with 250M Solana requests and unlimited endpoints",
       "$149 per month, with 100M Solana requests and 25 RPC Endpoints today",
@@ -275,13 +335,13 @@ const BANK: Question[] = [
     ],
     answer: 0,
     explain:
-      "scale is $249/mo (most popular) with 250M requests, unlimited RPC Endpoints, 10 team members, and Email support.",
+      "Scale is $249/mo (the most popular plan) with 250M requests, unlimited RPC Endpoints, 10 team members, and Email support.",
   },
   {
-    id: "i6",
+    id: "i10",
     level: "intermediate",
-    topic: "pricing",
-    q: "What is the published monthly price of the Ironforge business plan tier?",
+    topic: "company-products",
+    q: "What is the published monthly price of the Ironforge business plan?",
     options: [
       "$999 per month, with 750M Solana requests and full RPC Colocation",
       "$499 per month, with 350M Solana requests and full RPC Colocation",
@@ -290,72 +350,164 @@ const BANK: Question[] = [
     ],
     answer: 0,
     explain:
-      "business is $999/mo with 750M requests, RPC Colocation, 99.95% SLA, Slack/Telegram support, and onboarding support.",
+      "Business is $999/mo with 750M requests, RPC Colocation, 99.95% SLA, Slack/Telegram support, and onboarding support.",
   },
   {
-    id: "i7",
+    id: "i11",
     level: "intermediate",
-    topic: "pricing",
-    q: "What are Ironforge's RPC Endpoint limits across the four plan tiers?",
+    topic: "industry",
+    q: "What is the unit of Solana transaction execution cost called?",
     options: [
-      "free 2, hobby 3, scale unlimited, business unlimited RPC Endpoints",
-      "free 1, hobby 2, scale 5 endpoints, business 25 endpoints per workspace",
-      "free 5, hobby 10, scale 50 endpoints, business 100 endpoints per shop",
-      "free 0, hobby 1, scale 3 endpoints, business 10 endpoints per workspace",
+      "A compute unit (CU), the Solana equivalent of EVM gas units",
+      "A computation gas (CGAS), the Solana equivalent of L1 gas",
+      "A transaction priority weight unit, the Solana load metric",
+      "A Solana priority slot ticket, the on-chain bandwidth coin",
     ],
     answer: 0,
     explain:
-      "Endpoint limits are free 2, hobby 3, scale unlimited, business unlimited. RPC Colocation is the business-only differentiator.",
+      "Solana transactions are metered in compute units (CU). A single transaction can request up to 1.4M CU.",
   },
   {
-    id: "i8",
+    id: "i12",
     level: "intermediate",
-    topic: "products",
-    q: "How does Ironforge's Sequential RPC Routing differ from Parallel routing?",
-    options: [
-      "Sequential tries one RPC then falls back, Parallel races 3 RPC nodes",
-      "Sequential races 3 RPC nodes in parallel, Parallel only tries one RPC",
-      "Sequential and Parallel are identical, only the billing label differs",
-      "Sequential uses Geyser streams, Parallel uses gRPC Yellowstone calls",
-    ],
-    answer: 0,
-    explain:
-      "Sequential tries one RPC and falls back on failure (cheaper, higher latency). Parallel races multiple RPCs and consumes 3x request volume.",
-  },
-  {
-    id: "i9",
-    level: "intermediate",
-    topic: "solana",
+    topic: "industry",
     q: "What does the Solana getRecentPrioritizationFees RPC method return?",
     options: [
-      "Recent priority fee samples in micro-lamports per compute unit observed",
-      "Recent vote transactions submitted by Solana validators per slot here",
-      "Recent staked-connections allocations across Helius and Triton One",
-      "Recent QUIC packet drops from a Solana validator TPU port over time",
+      "Recent priority fee samples in micro-lamports per compute unit",
+      "Recent vote transactions submitted by Solana validators per slot",
+      "Recent staked-connections allocations across Helius and Triton",
+      "Recent QUIC packet drops from a Solana validator TPU port today",
     ],
     answer: 0,
     explain:
       "getRecentPrioritizationFees returns recent priority fee observations in micro-lamports per CU, used to tune sendTransaction priority.",
   },
+
+  // ───────── EXPERT (12) · 4 fun-facts, 4 products, 4 industry ─────────
   {
-    id: "i10",
-    level: "intermediate",
-    topic: "solana",
-    q: "What is the maximum compute units a Solana transaction can request?",
+    id: "e1",
+    level: "expert",
+    topic: "company-fun-facts",
+    q: "What was Italo Casas's notable open-source role before founding Ironforge?",
     options: [
-      "1.4M compute units is the per-transaction Solana protocol ceiling today",
-      "200k compute units is the per-transaction Solana protocol default",
-      "30M compute units is the per-transaction Solana protocol ceiling now",
-      "60M compute units is the per-transaction Solana protocol ceiling for v2",
+      "He served as a member of the Node.js core technical committee team",
+      "He served as a member of the Solana Labs core protocol engineer team",
+      "He served as a member of the Anchor framework lead developer team",
+      "He served as a member of the Firedancer client core protocol team",
     ],
     answer: 0,
     explain:
-      "A Solana transaction can request up to 1.4M CU. The default request without ComputeBudget is 200k CU per instruction.",
+      "Italo Casas's X bio (italoacasas) and GitHub history list him as a Node.js core team member before he founded Ironforge in 2022.",
   },
   {
-    id: "i11",
-    level: "intermediate",
-    topic: "solana",
+    id: "e2",
+    level: "expert",
+    topic: "company-fun-facts",
+    q: "What new flagship product did Sanctum launch using the Ironforge team in 2025?",
+    options: [
+      "Sanctum Gateway, a Solana transaction aggregator launched in July 2025",
+      "Sanctum Compass, a Solana liquid-staking aggregator launched in July 2025",
+      "Sanctum Forge, a Solana validator client product launched in August 2025",
+      "Sanctum Anvil, a Solana developer wallet product launched in August 2025",
+    ],
+    answer: 0,
+    explain:
+      "On July 22, 2025, Sanctum announced Sanctum Gateway, 'Solana's transaction aggregator,' built jointly with the recently acquired Ironforge team.",
+  },
+  {
+    id: "e3",
+    level: "expert",
+    topic: "company-fun-facts",
+    q: "What new business vertical did the Ironforge acquisition open up for Sanctum?",
+    options: [
+      "Transaction infrastructure, beyond Sanctum's original liquid-staking vertical",
+      "Liquid restaking primitives, beyond Sanctum's original LST vertical of Solana",
+      "Centralized exchange listings, beyond Sanctum's original LST vertical of Solana",
+      "Validator hardware sales, beyond Sanctum's original LST vertical on Solana",
+    ],
+    answer: 0,
+    explain:
+      "Per Sanctum's blog and Blockworks, the Ironforge acquisition was Sanctum's first non-LST vertical, branded as 'transaction infrastructure'.",
+  },
+  {
+    id: "e4",
+    level: "expert",
+    topic: "company-fun-facts",
+    q: "Which six investors are named in Ironforge's 2023 pre-seed funding round?",
+    options: [
+      "Reciprocal, Hash3, 6th Man Ventures, Alchemy, Monoceros, and Portage Ventures",
+      "Multicoin, Hash3, 6th Man Ventures, Alchemy, Monoceros, and Portage Ventures",
+      "Paradigm, Hash3, 6th Man Ventures, Alchemy, Monoceros, and Portage Ventures",
+      "a16z crypto, Hash3, 6th Man Ventures, Alchemy, Monoceros, and Portage Ventures",
+    ],
+    answer: 0,
+    explain:
+      "Per Ironforge's pre-seed blog: Reciprocal Ventures led, with Hash3, 6th Man Ventures, Alchemy, Monoceros Ventures, and Portage Ventures participating.",
+  },
+  {
+    id: "e5",
+    level: "expert",
+    topic: "company-products",
+    q: "What was the 'Sequential' RPC routing algorithm originally called by Ironforge?",
+    options: [
+      "Round Robin, renamed Sequential on the Ironforge changelog of February 5, 2024",
+      "Failover Stack, renamed Sequential on the Ironforge changelog of January 5, 2024",
+      "Race Mode, renamed Sequential on the Ironforge changelog of February 12, 2024",
+      "Backup Loop, renamed Sequential on the Ironforge changelog of February 19, 2024",
+    ],
+    answer: 0,
+    explain:
+      "Per the Ironforge changelog of February 5, 2024, the previously released Round Robin routing algorithm was renamed 'Sequential' to reflect its actual behavior.",
+  },
+  {
+    id: "e6",
+    level: "expert",
+    topic: "company-products",
+    q: "What is the request consumption multiplier of Parallel RPC Routing on Ironforge?",
+    options: [
+      "3x, because Ironforge races three separate Solana RPC nodes simultaneously",
+      "1x, because Ironforge only counts the first valid Solana RPC response per call",
+      "5x, because Ironforge races five separate Solana RPC nodes simultaneously",
+      "2x, because Ironforge races two RPC nodes plus a single Geyser feed today",
+    ],
+    answer: 0,
+    explain:
+      "Parallel RPC Routing fires the same request to 3 Solana RPCs at once, returning the first valid response and consuming 3x request volume.",
+  },
+  {
+    id: "e7",
+    level: "expert",
+    topic: "company-products",
+    q: "On which Ironforge plan tier is RPC Colocation included as a feature?",
+    options: [
+      "Only on business $999/mo, where dedicated Solana nodes are part of the plan",
+      "Only on scale $249/mo, where dedicated Solana nodes are part of the plan",
+      "On hobby $49/mo and above, where dedicated Solana nodes are a plan feature",
+      "On every plan tier including the free $0/mo plan, as a standard plan feature",
+    ],
+    answer: 0,
+    explain:
+      "RPC Colocation, your dedicated Solana RPC nodes inside Ironforge's network, is included only on the business $999/mo plan tier.",
+  },
+  {
+    id: "e8",
+    level: "expert",
+    topic: "company-products",
+    q: "What is the unique observability metric Ironforge tracks every 10 seconds per RPC?",
+    options: [
+      "Slot drift, how many slots an RPC endpoint lags behind the network reference set",
+      "Block density, how many transactions an RPC endpoint streamed back per slot today",
+      "Vote share, what fraction of stake-weighted votes the RPC endpoint observed today",
+      "Tip rate, the average Jito tip an RPC endpoint observed in the last 10 seconds today",
+    ],
+    answer: 0,
+    explain:
+      "Per Sanctum's RPC guide, Ironforge uniquely tracks slot drift per endpoint every 10 seconds against a reference set of network RPCs from New York.",
+  },
+  {
+    id: "e9",
+    level: "expert",
+    topic: "industry",
     q: "What is the unit of a Solana priority fee in the priceComputeUnit field?",
     options: [
       "Micro-lamports per compute unit, set via the ComputeBudget instruction",
@@ -368,176 +520,9 @@ const BANK: Question[] = [
       "Priority fees are denominated in micro-lamports per compute unit. They are set via the ComputeBudgetProgram SetComputeUnitPrice instruction.",
   },
   {
-    id: "i12",
-    level: "intermediate",
-    topic: "solana",
-    q: "How is getProgramAccounts pagination usually narrowed on Solana?",
-    options: [
-      "With memcmp filters and dataSize, plus an offset and base58 byte search",
-      "With BigQuery offsets exposed via the Solana Beach explorer REST API",
-      "With Yellowstone gRPC subscriptions paged across each leader stream",
-      "With Hellomoon snapshot exports paged through Triton One archive nodes",
-    ],
-    answer: 0,
-    explain:
-      "getProgramAccounts is filtered with memcmp (offset + base58 bytes) and dataSize filters. It does not use Yellowstone or Hellomoon for pagination.",
-  },
-
-  // ───────── EXPERT (12) ─────────  target choice length ~64-70
-  {
-    id: "e1",
-    level: "expert",
-    topic: "products",
-    q: "On which Ironforge plan tier is RPC Colocation included as a feature?",
-    options: [
-      "Only on business $999/mo, where dedicated Solana RPC nodes are part of the plan",
-      "Only on scale $249/mo, where dedicated Solana RPC nodes are part of the package",
-      "On hobby $49/mo and above, where dedicated Solana nodes are part of the package",
-      "On every plan tier including the free $0/mo plan, as a standard plan feature",
-    ],
-    answer: 0,
-    explain:
-      "RPC Colocation, your dedicated Solana RPC nodes inside Ironforge's network, is included only on the business $999/mo plan tier.",
-  },
-  {
-    id: "e2",
-    level: "expert",
-    topic: "products",
-    q: "On which Ironforge plan tier does the 99.95% Reliability SLA become available?",
-    options: [
-      "Only on business $999/mo, alongside Slack and Telegram and Email support channels",
-      "Only on scale $249/mo, alongside Email support and unlimited RPC Endpoints today",
-      "On hobby $49/mo and above, as a part of the Discord community support tier today",
-      "On every plan tier including the free $0/mo plan, as a standard plan feature",
-    ],
-    answer: 0,
-    explain:
-      "The 99.95% Reliability SLA is a business-only commitment, alongside RPC Colocation and Slack/Telegram support channels.",
-  },
-  {
-    id: "e3",
-    level: "expert",
-    topic: "products",
-    q: "What is the request consumption multiplier of Parallel RPC Routing on Ironforge?",
-    options: [
-      "3x, because Ironforge races three separate Solana RPC nodes simultaneously today",
-      "1x, because Ironforge only counts the first valid Solana RPC response per call",
-      "5x, because Ironforge races five separate Solana RPC nodes simultaneously today",
-      "2x, because Ironforge races two Solana RPC nodes plus a single Geyser feed today",
-    ],
-    answer: 0,
-    explain:
-      "Parallel RPC Routing fires the same request to 3 Solana RPCs at once, returning the first valid response and consuming 3x request volume.",
-  },
-  {
-    id: "e4",
-    level: "expert",
-    topic: "solana",
-    q: "How does getSignaturesForAddress on Solana paginate older transaction history?",
-    options: [
-      "With before and until cursors that each point at a base58 transaction signature",
-      "With block numbers, like Ethereum's eth_getLogs fromBlock and toBlock filter",
-      "With Geyser subscription cursors maintained by the Yellowstone plugin alone today",
-      "With Hellomoon archive offsets exposed via QuickNode's Solana Streams hookup",
-    ],
-    answer: 0,
-    explain:
-      "getSignaturesForAddress paginates with before and until parameters, both base58 transaction signatures, plus a limit. No block numbers.",
-  },
-  {
-    id: "e5",
-    level: "expert",
-    topic: "solana",
-    q: "What does Solana's simulateTransaction return regarding compute unit usage?",
-    options: [
-      "It returns the unitsConsumed field, the actual compute units the TX would use",
-      "It returns the priorityFeeBid field, the priority paid in lamports per slot today",
-      "It returns the nonceAccount field, the nonce used to pin the simulation context",
-      "It returns the leaderHint field, the next leader scheduled to land this TX today",
-    ],
-    answer: 0,
-    explain:
-      "simulateTransaction returns unitsConsumed, the exact compute units the transaction would use. This is critical for tuning ComputeBudget.",
-  },
-  {
-    id: "e6",
-    level: "expert",
-    topic: "solana",
-    q: "What is the difference between a Solana slot and a Solana block in protocol terms?",
-    options: [
-      "Slots are time intervals (~400ms), blocks are produced inside slots by leaders",
-      "Slots and blocks are the same in Solana, the slot field is just a legacy alias",
-      "Slots are signature batches, blocks are MEV bundles produced by Jito-Solana code",
-      "Slots are validator vote groups, blocks are stake-weighted bundles per epoch slot",
-    ],
-    answer: 0,
-    explain:
-      "A slot is a fixed ~400ms interval. A block (also called a confirmed block) is produced by the slot's leader. Skipped slots have no block.",
-  },
-  {
-    id: "e7",
-    level: "expert",
-    topic: "solana",
-    q: "How long does each Solana validator stay as the leader before rotating in turn?",
-    options: [
-      "4 consecutive slots per leader, after which the leader schedule rotates next up",
-      "1 single slot per leader, after which the leader schedule rotates to the next up",
-      "16 consecutive slots per leader, after which the leader schedule rotates next up",
-      "32 consecutive slots per leader, after which the leader schedule rotates next up",
-    ],
-    answer: 0,
-    explain:
-      "The Solana leader schedule assigns 4 consecutive slots (~1.6s) per leader before rotating. This shapes how sendTransaction lands.",
-  },
-  {
-    id: "e8",
-    level: "expert",
-    topic: "solana",
-    q: "How does Solana separate vote transactions from non-vote transactions on the wire?",
-    options: [
-      "Vote and non-vote TXs use separate QUIC streams with separate stake-weighted QoS",
-      "Vote and non-vote TXs are sent over identical TCP streams, blended in the mempool",
-      "Vote and non-vote TXs are filtered post-hoc by a Yellowstone gRPC plugin per slot",
-      "Vote and non-vote TXs are routed through a single Geyser plugin into the bank tree",
-    ],
-    answer: 0,
-    explain:
-      "Solana validators separate vote and non-vote traffic on different QUIC streams and apply stake-weighted QoS to non-vote transactions.",
-  },
-  {
-    id: "e9",
-    level: "expert",
-    topic: "solana",
-    q: "What is Solana stake-weighted QoS designed to do for transaction routing today?",
-    options: [
-      "Give higher TPU bandwidth share to peers proportional to their staked SOL today",
-      "Give higher RPC bandwidth share to Helius peers paying for staked-connections seats",
-      "Give higher mempool priority to Jito-Solana bundles regardless of any staked SOL",
-      "Give higher Yellowstone gRPC priority to QuickNode peers regardless of staked SOL",
-    ],
-    answer: 0,
-    explain:
-      "Stake-weighted QoS allocates TPU ingress bandwidth proportional to a peer's staked SOL, so well-staked nodes get more reliable TX landing.",
-  },
-  {
     id: "e10",
     level: "expert",
-    topic: "solana",
-    q: "What does Helius's staked-connections concept solve in the Solana RPC market today?",
-    options: [
-      "It buys validator stake-weighted ingress so non-vote TXs land more reliably today",
-      "It mines Solana MEV bundles using Jito-Solana code paths shared by all RPC nodes",
-      "It serves Yellowstone gRPC streams across QuickNode and Triton One archive nodes",
-      "It runs Firedancer light clients embedded in every QuickNode and Syndica RPC node",
-    ],
-    answer: 0,
-    explain:
-      "Helius staked-connections piggyback on a validator's stake-weighted QoS to give RPC users more reliable TX landing, especially under load.",
-  },
-  {
-    id: "e11",
-    level: "expert",
-    topic: "solana",
+    topic: "industry",
     q: "What are the three Solana commitment levels exposed on most JSON-RPC methods today?",
     options: [
       "processed, confirmed, and finalized, where finalized is rooted by supermajority",
@@ -550,27 +535,41 @@ const BANK: Question[] = [
       "Solana commitment levels are processed, confirmed, and finalized. Finalized means rooted by a supermajority of stake on the network.",
   },
   {
-    id: "e12",
+    id: "e11",
     level: "expert",
-    topic: "solana",
-    q: "What is the canonical name of the Solana production network used by mainnet dApps today?",
+    topic: "industry",
+    q: "What is Solana stake-weighted QoS designed to do for transaction routing today?",
     options: [
-      "mainnet-beta, the production Solana cluster used by Jupiter, Solflare, and Kamino",
-      "mainnet-prod, the production Solana cluster used by Jupiter, Solflare, and Kamino",
-      "mainnet-final, the production Solana cluster used by Jupiter, Solflare, and Kamino",
-      "mainnet-stable, the production Solana cluster used by Jupiter, Solflare, and Kamino",
+      "Give higher TPU bandwidth share to peers proportional to their staked SOL today",
+      "Give higher RPC bandwidth share to Helius peers paying for staked-connections seats",
+      "Give higher mempool priority to Jito-Solana bundles regardless of any staked SOL",
+      "Give higher Yellowstone gRPC priority to QuickNode peers regardless of staked SOL",
     ],
     answer: 0,
     explain:
-      "Solana's production cluster has historically been named mainnet-beta. Devnet and Testnet are the two non-production clusters.",
+      "Stake-weighted QoS allocates TPU ingress bandwidth proportional to a peer's staked SOL, so well-staked nodes get more reliable TX landing.",
+  },
+  {
+    id: "e12",
+    level: "expert",
+    topic: "industry",
+    q: "How is getProgramAccounts pagination usually narrowed on Solana?",
+    options: [
+      "With memcmp filters and dataSize, plus an offset and base58 byte search",
+      "With BigQuery offsets exposed via the Solana Beach explorer REST API",
+      "With Yellowstone gRPC subscriptions paged across each leader stream",
+      "With Hellomoon snapshot exports paged through Triton One archive nodes",
+    ],
+    answer: 0,
+    explain:
+      "getProgramAccounts is filtered with memcmp (offset + base58 bytes) and dataSize filters. It does not use Yellowstone or Hellomoon for pagination.",
   },
 ];
 
 const TOPIC_LABEL: Record<string, string> = {
-  company: "Ironforge product knowledge",
-  products: "Sequential, Parallel, Colocation",
-  solana: "Solana protocol and RPC methods",
-  pricing: "Plan tiers and pricing",
+  "company-fun-facts": "Ironforge company fun facts",
+  "company-products": "Ironforge product line and pricing",
+  industry: "Solana protocol and RPC methods",
 };
 
 // ── Helpers ────────────────────────────────────────────────
